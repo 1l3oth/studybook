@@ -24,7 +24,7 @@ def e(s):
 
 
 HANGUL = re.compile('[가-힣ㄱ-ㅎ]')
-V = 'v=voc4'  # bump when assets change, so a new page never meets an old cached stylesheet
+V = 'v=voc5'  # bump when assets change, so a new page never meets an old cached stylesheet
 SITE = 'https://1l3oth.github.io/studybook/'
 
 
@@ -108,6 +108,14 @@ ME_SVG = ('<svg class="av" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32
           '<ellipse class="mouth" cx="32" cy="37.5" rx="3.2" ry="1.6" fill="#9C4A3E"/></svg>')
 
 
+def alines(it, check=''):
+    """A long answer split into short numbered lines, Korean over English, so it is easy to learn line by line."""
+    rows = ''.join(f'<li><span class="al-n">{i}</span><div><p class="ako" lang="ko">{t(ln["ko"])}</p>'
+                   + (f'<p class="aen">{t(ln["en"])}</p>' if ln.get('en') else '') + '</div></li>'
+                   for i, ln in enumerate(it['alines'], 1))
+    return f'<ol class="alines">{rows}</ol>{check}'
+
+
 def chat_pair(it, n, trap, them, me):
     """One question and answer as two chat messages. The answer stays covered until you tap it."""
     aid = f'qa{n}'
@@ -115,6 +123,8 @@ def chat_pair(it, n, trap, them, me):
     check = f'<span class="check">{ui("확인 필요 · check", "check")}</span>' if it.get('check') else ''
     why = f'<p class="why">{t(it["why"])}</p>' if it.get('why') else ''
     aen = f'<p class="aen">{xp(it.get("aen_audio"))}{t(it["aen"])}</p>' if it.get('aen') else ''
+    body = (alines(it, check) + (f'<p class="aen">{xp(it.get("aen_audio"))}{ui("전체 영어 듣기", "Whole answer in English")}</p>' if it.get('aen_audio') else '')
+            if it.get('alines') else f'<p class="{he("ako", it.get("aen"))}" lang="ko">{t(it["a"])}{check}</p>{aen}')
     tag = f'<span class="trap-tag">{ui("함정", "Trap")}</span>' if trap else ''
     qa_au = it.get('iaudio') or it.get('qaudio')
     return (f'<div class="msg them{" trap" if trap else ""}">{ASKER_SVG}<div class="bub">'
@@ -123,7 +133,7 @@ def chat_pair(it, n, trap, them, me):
             f'{listen(qa_au, mini=True)}</div></div>'
             f'<div class="msg me"><div class="bub ans" id="{aid}"><span class="who">{m(me)}</span>'
             f'<button class="cover" type="button" aria-controls="{aid}">{ui("먼저 생각하고, 탭하세요", "Think of your answer, then tap")}</button>'
-            f'<div class="inner"><p class="{he("ako", it.get("aen"))}" lang="ko">{t(it["a"])}{check}</p>{aen}'
+            f'<div class="inner">{body}'
             f'{listen(it.get("audio"), mini=True)}{why}</div>'
             f'<span class="dots" aria-hidden="true"><i></i><i></i><i></i></span></div>{ME_SVG}</div>')
 

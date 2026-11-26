@@ -341,10 +341,60 @@
      "qen": "Can you simply describe your topic?",
      "a": "제가 발표에서 이야기하고 싶은 것은 한국에 온 후 새로 시작한 요리입니다. 한국에 오기 전에는 요리를 거의 하지 않았습니다. 하지만 한국에 와서 캄보디아 음식이 그리워졌고, 밖에서 음식을 사 먹는 비용도 아끼고 싶어서 요리를 시작했습니다. 그중에서 제가 가장 자주 만드는 음식은 캄보디아 음식인 차 스빼이입니다. 양배추와 고기를 볶아서 만들고, 제가 매운 음식을 좋아해서 고추도 꼭 넣습니다. 요리를 하면서 식비를 절약할 수 있게 되었고, 좋아하는 고향 음식도 직접 만들어 먹을 수 있어서 좋았습니다. 또 혼자 생활하면서 스스로 음식을 만드는 방법도 배우게 되었습니다. 앞으로는 한국 음식도 배워서 캄보디아에 돌아가면 부모님께 직접 만들어 드리고 싶습니다.",
      "aen": "What I want to talk about in my presentation is cooking, which I started after coming to Korea. Before coming to Korea, I barely cooked. However, after coming to Korea I missed Cambodian food, and I also wanted to save on the cost of eating out, so I started cooking. Among the dishes I make, the one I make most often is a Cambodian dish called cha spey. I make it by stir-frying cabbage and meat, and because I like spicy food, I always add chili. By cooking, I was able to save on food expenses, and it was great to be able to make and eat my favorite hometown food myself. Also, while living alone, I learned how to make food on my own. In the future, I want to learn Korean food too, so when I return to Cambodia I can make it myself for my parents.",
-     "why": "Your 30-second summary of the whole talk, in your own words.",
+     "why": "Your 30-second summary in 12 short lines. Memory hook: topic, before, miss food + money, cha spey, good things, parents.",
      "audio": "audio/k-topic-summary.mp3",
      "aen_audio": "audio/e-208ea248ff.mp3",
-     "iaudio": "audio/i-0b36e0ea12.mp3"
+     "iaudio": "audio/i-0b36e0ea12.mp3",
+     "alines": [
+      {
+       "ko": "제가 발표에서 이야기하고 싶은 것은 한국에 온 후 새로 시작한 요리입니다.",
+       "en": "My topic: cooking, which I started after coming to Korea."
+      },
+      {
+       "ko": "한국에 오기 전에는 요리를 거의 하지 않았습니다.",
+       "en": "Before Korea, I barely cooked."
+      },
+      {
+       "ko": "하지만 한국에 와서 캄보디아 음식이 그리워졌고,",
+       "en": "But in Korea I missed Cambodian food,"
+      },
+      {
+       "ko": "밖에서 음식을 사 먹는 비용도 아끼고 싶어서 요리를 시작했습니다.",
+       "en": "and I wanted to save the cost of eating out, so I started cooking."
+      },
+      {
+       "ko": "그중에서 제가 가장 자주 만드는 음식은 캄보디아 음식인 차 스빼이입니다.",
+       "en": "The dish I make most is a Cambodian dish, cha spey."
+      },
+      {
+       "ko": "양배추와 고기를 볶아서 만들고,",
+       "en": "I stir-fry cabbage and meat,"
+      },
+      {
+       "ko": "제가 매운 음식을 좋아해서 고추도 꼭 넣습니다.",
+       "en": "and I like spicy food, so I always add chili."
+      },
+      {
+       "ko": "요리를 하면서 식비를 절약할 수 있게 되었고,",
+       "en": "Cooking let me save on food costs,"
+      },
+      {
+       "ko": "좋아하는 고향 음식도 직접 만들어 먹을 수 있어서 좋았습니다.",
+       "en": "and I liked making my favorite hometown food myself."
+      },
+      {
+       "ko": "또 혼자 생활하면서 스스로 음식을 만드는 방법도 배우게 되었습니다.",
+       "en": "Living alone, I also learned to cook for myself."
+      },
+      {
+       "ko": "앞으로는 한국 음식도 배워서",
+       "en": "In the future I want to learn Korean food too,"
+      },
+      {
+       "ko": "캄보디아에 돌아가면 부모님께 직접 만들어 드리고 싶습니다.",
+       "en": "and cook it for my parents when I go back to Cambodia."
+      }
+     ]
     },
     {
      "group": "1 시작 · Opening",
@@ -383,13 +433,13 @@
      "group": "2 이유 · Why I started",
      "q": "언제부터 요리를 시작했습니까?",
      "qen": "When did you start cooking?",
-     "a": "한국에 온 후에 시작했습니다. 정확한 날짜는 기억이 안 나지만, 캄보디아 음식이 그리워서 시작했습니다.",
+     "a": "한국에 온 후에 바로 시작했습니다. 캄보디아 음식이 그리웠고, 밖에서 사 먹으면 돈이 많이 들었기 때문입니다.",
      "check": true,
-     "aen": "I started after coming to Korea. I do not remember the exact date, but I started because I missed Cambodian food.",
+     "aen": "Right after I came to Korea, because I missed Cambodian food and eating out cost a lot.",
      "why": "꼬리 질문 · Follow-up. The talk never gives a date. Put your real month here if you remember it.",
-     "audio": "audio/kf97fbc84.mp3",
-     "aen_audio": "audio/e-949e6d87da.mp3",
-     "iaudio": "audio/i-5c6f2707ed.mp3"
+     "audio": "audio/k-9f7a46cac2.mp3",
+     "iaudio": "audio/i-5c6f2707ed.mp3",
+     "aen_audio": "audio/e-21feb26ad4.mp3"
     },
     {
      "q": "한국에 오기 전에는 누가 요리를 했습니까?",
@@ -440,25 +490,24 @@
      "group": "3 차 스빼이 · Cha spey",
      "q": "왜 고추를 꼭 넣습니까?",
      "qen": "Why do you always add chili?",
-     "a": "고추를 넣으면 맛이 더 좋아서 항상 넣습니다.",
-     "check": true,
-     "aen": "It tastes better with chili, so I always add it.",
-     "audio": "audio/kf09d2882.mp3",
-     "aen_audio": "audio/e-1d5ea2908c.mp3",
+     "a": "제가 매운 음식을 좋아해서 고추를 꼭 넣습니다. 고추를 넣으면 맛이 더 좋습니다.",
+     "aen": "I like spicy food, so I always add chili. It tastes better with chili.",
+     "audio": "audio/k-57594f47cc.mp3",
      "iaudio": "audio/i-bb5c2c5dda.mp3",
-     "why": "꼬리 질문 · Follow-up. Line 3.5."
+     "why": "꼬리 질문 · Follow-up. Line 3.5.",
+     "aen_audio": "audio/e-91617047fb.mp3"
     },
     {
      "group": "3 차 스빼이 · Cha spey",
      "q": "재료는 어디에서 삽니까?",
      "qen": "Where do you buy ingredients?",
-     "a": "보통 영등포시장에서 장을 봅니다. 고추는 쿠팡에서 냉동 고추를 삽니다.",
+     "a": "보통 집 근처 마트에서 장을 봅니다. 고추는 쿠팡에서 냉동 고추를 삽니다.",
      "check": true,
-     "aen": "I usually do my shopping at Yeongdeungpo Market. Chili I buy frozen on Coupang.",
-     "audio": "audio/c-qa-shop.mp3",
-     "aen_audio": "audio/e-d826781864.mp3",
+     "aen": "I usually shop at a mart near my home. I buy frozen chili on Coupang.",
+     "audio": "audio/k-0bed83f1ca.mp3",
      "iaudio": "audio/i-4e194e626e.mp3",
-     "why": "꼬리 질문 · Follow-up. "
+     "why": "꼬리 질문 · Follow-up. ",
+     "aen_audio": "audio/e-f475c7327b.mp3"
     },
     {
      "group": "3 차 스빼이 · Cha spey",
@@ -486,13 +535,13 @@
      "group": "3 차 스빼이 · Cha spey",
      "q": "차 스빼이 말고 또 무엇을 만듭니까?",
      "qen": "What else do you make besides cha spey?",
-     "a": "아목이나 커리 같은 캄보디아 음식도 만듭니다.",
+     "a": "주로 차 스빼이를 만들지만, 가끔 다른 캄보디아 볶음 요리도 만듭니다.",
      "check": true,
-     "aen": "I also make Cambodian dishes like amok and curry.",
-     "audio": "audio/kc4c5132c.mp3",
-     "aen_audio": "audio/e-c98fa99ddd.mp3",
+     "aen": "Mostly cha spey, but sometimes other Cambodian stir-fries too.",
+     "audio": "audio/k-96a2017a4b.mp3",
      "iaudio": "audio/i-23714e0d02.mp3",
-     "why": "꼬리 질문 · Follow-up. "
+     "why": "꼬리 질문 · Follow-up. ",
+     "aen_audio": "audio/e-9fb6c7c31d.mp3"
     },
     {
      "group": "4 짠맛 · Too salty",
@@ -554,13 +603,13 @@
      "group": "6 마무리 · Closing",
      "q": "부모님께 어떤 한국 음식을 만들어 드리고 싶습니까?",
      "qen": "Which Korean food do you want to make for your parents?",
-     "a": "아직 정하지 않았지만, 부모님이 처음 드셔 보는 음식이면 좋겠습니다.",
+     "a": "아직 배우는 중이라서 정하지 않았지만, 김치찌개나 불고기를 만들어 드리고 싶습니다.",
      "check": true,
-     "aen": "I have not decided yet, but I would like it to be a dish they have never tried.",
+     "aen": "I am still learning, so I have not decided, but I would like to make kimchi stew or bulgogi for them.",
      "why": "꼬리 질문 · Follow-up. Line 6.4. Put the real dish here once you choose one.",
-     "audio": "audio/c-qa-which.mp3",
-     "aen_audio": "audio/e-e571e19541.mp3",
-     "iaudio": "audio/i-4f797bd642.mp3"
+     "audio": "audio/k-7a261241f1.mp3",
+     "iaudio": "audio/i-4f797bd642.mp3",
+     "aen_audio": "audio/e-9c16c385e0.mp3"
     },
     {
      "group": "6 마무리 · Closing",
